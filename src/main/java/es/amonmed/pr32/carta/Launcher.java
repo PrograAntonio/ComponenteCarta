@@ -1,4 +1,4 @@
-package es.amonmed.carta;
+package es.amonmed.pr32.carta;
 
 import javafx.application.Application;
 

@@ -1,0 +1,14 @@
+/* El color de fondo del anverso lo pone la propiedad "color" de la carta. */
+.carta .carta-frente {
+    -fx-background-radius: 12;
+}
+
+.carta .carta-borde {
+    -fx-border-color: #2563EB;
+    -fx-border-width: 3;
+    -fx-border-radius: 12;
+}
+
+.carta:disabled {
+    -fx-opacity: 0.4;
+}

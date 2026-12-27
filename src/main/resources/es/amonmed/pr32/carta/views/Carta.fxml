@@ -6,10 +6,10 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane onMouseClicked="#voltearCarta" prefHeight="170.0" prefWidth="120.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="es.amonmed.carta.Controllers.CartaControlador">
+<fx:root type="AnchorPane" stylesheets="@../styles/Carta.css" prefHeight="170.0" prefWidth="120.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="es.amonmed.pr32.carta.Controllers.CartaControlador">
    <children>
       <!--El frente empieza oculto y muestra el número de la carta.-->
-      <StackPane fx:id="frente" prefHeight="170.0" prefWidth="120.0" style="-fx-background-color: #F7C948; -fx-background-radius: 12;" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+      <StackPane fx:id="frente" styleClass="carta-frente" prefHeight="170.0" prefWidth="120.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
             <Label fx:id="valor_carta" text="7">
                <font>
@@ -32,6 +32,6 @@
          </children>
       </StackPane>
       <!--Pongo el borde encima de las dos caras sin tapar sus clics.-->
-      <StackPane fx:id="borde_carta" mouseTransparent="true" style="-fx-border-color: #2563EB; -fx-border-width: 3; -fx-border-radius: 12;" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+      <StackPane fx:id="borde_carta" styleClass="carta-borde" mouseTransparent="true" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
    </children>
-</AnchorPane>
+</fx:root>

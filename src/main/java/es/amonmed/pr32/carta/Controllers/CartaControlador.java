@@ -1,11 +1,10 @@
-package es.amonmed.carta.Controllers;
+package es.amonmed.pr32.carta.Controllers;
 
-import es.amonmed.carta.models.Tipo;
+import es.amonmed.pr32.carta.models.Tipo;
 import javafx.fxml.FXML;
 import javafx.geometry.Pos;
 import javafx.scene.Node;
 import javafx.scene.control.Label;
-import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
@@ -21,13 +20,6 @@ public class CartaControlador {
     private StackPane reverso;
     @FXML
     private StackPane borde_carta;
-    //Para probar el componente, el doble clic voltea una carta seleccionada.
-    @FXML
-    private void voltearCarta(MouseEvent evento) {
-        if (evento.getClickCount() == 2 && borde_carta.isVisible()) {
-            setBocaArriba(!frente.isVisible());
-        }
-    }
 
     @FXML
     private Label valor_carta;
@@ -91,11 +83,11 @@ public class CartaControlador {
 
     //Cambio el fondo del frente y conservo las esquinas redondeadas.
     public void setColor(String color) {
-        frente.setStyle("-fx-background-color: " + color + "; -fx-background-radius: 12;");
+        frente.setStyle("-fx-background-color: " + color + ";");
     }
 
     //Muestro u oculto el marco de selección.
-    public void setSeleccionda(boolean seleccionada) {
+    public void setSeleccionada(boolean seleccionada) {
         borde_carta.setVisible(seleccionada);
     }
 

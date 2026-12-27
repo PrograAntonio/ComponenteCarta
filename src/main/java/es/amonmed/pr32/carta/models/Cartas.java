@@ -1,4 +1,4 @@
-package es.amonmed.carta.models;
+package es.amonmed.pr32.carta.models;
 
 public class Cartas {
     private final Tipo tipo;
